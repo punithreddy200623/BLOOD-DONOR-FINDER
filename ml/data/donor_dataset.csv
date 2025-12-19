@@ -1,0 +1,501 @@
+name,age,blood_type,smoker,recent_donation,last_donate_date,state,district,health_status,phone_number,email
+Kiran Gupta,33,B-,Yes,Yes,2023-06-29,Andhra Pradesh,Guntur,Average,9279332582,kiran.gupta903@outlook.com
+Rahul Joshi,41,O+,Yes,Yes,2025-02-01,Andhra Pradesh,Vijayawada,Poor,9411677890,rahul.joshi976@yahoo.com
+Vikas Singh,31,A-,No,No,2023-07-10,Tamil Nadu,Chennai,Average,9181987925,vikas.singh827@yahoo.com
+Pooja Sharma,45,AB+,No,Yes,2022-05-26,Karnataka,Hubli,Poor,9360220452,pooja.sharma400@gmail.com
+Manoj Singh,73,B-,No,No,2024-04-25,Telangana,Warangal,Excellent,9267251179,manoj.singh970@yahoo.com
+Neha Sharma,61,AB-,No,Yes,2025-03-26,Andhra Pradesh,Guntur,Poor,9698016641,neha.sharma434@yahoo.com
+Sita Singh,27,B-,Yes,Yes,2024-10-14,Maharashtra,Nagpur,Excellent,9133732912,sita.singh661@gmail.com
+Neha Gupta,42,A+,Yes,Yes,2025-11-09,Andhra Pradesh,Vijayawada,Average,9570348381,neha.gupta716@yahoo.com
+Pooja Khan,55,B+,Yes,Yes,2023-01-01,Maharashtra,Pune,Average,9437519023,pooja.khan526@gmail.com
+Divya Reddy,79,B-,Yes,No,2023-04-13,Andhra Pradesh,Vijayawada,Excellent,9690427388,divya.reddy360@gmail.com
+Karthik Reddy,64,B-,No,No,2022-04-21,Telangana,Warangal,Excellent,9211015818,karthik.reddy948@yahoo.com
+Rahul Iyer,39,AB-,No,No,2023-10-22,Karnataka,Bengaluru,Excellent,9785034704,rahul.iyer260@gmail.com
+Pooja Iyer,41,AB-,Yes,Yes,2022-12-15,Maharashtra,Mumbai,Good,9706791060,pooja.iyer195@gmail.com
+Rahul Singh,68,O+,Yes,Yes,2024-11-24,Andhra Pradesh,Vijayawada,Good,9054107375,rahul.singh782@gmail.com
+Kiran Patel,58,O-,No,No,2025-03-26,Andhra Pradesh,Guntur,Average,9464683787,kiran.patel78@outlook.com
+Pooja Singh,63,O+,No,Yes,2023-04-27,Andhra Pradesh,Guntur,Excellent,9306050305,pooja.singh274@outlook.com
+Sita Iyer,27,A-,No,Yes,2022-01-20,Tamil Nadu,Madurai,Good,9312709811,sita.iyer834@outlook.com
+Kiran Reddy,25,AB+,No,Yes,2022-09-17,Karnataka,Hubli,Poor,9603181191,kiran.reddy16@gmail.com
+Pooja Verma,37,O-,Yes,No,2024-07-07,Andhra Pradesh,Vijayawada,Average,9428351366,pooja.verma180@yahoo.com
+Sita Verma,43,A-,Yes,Yes,2023-12-02,Karnataka,Mysuru,Poor,9501040363,sita.verma523@outlook.com
+Sita Patel,74,A-,No,Yes,2025-10-02,Maharashtra,Nagpur,Excellent,9988302398,sita.patel248@gmail.com
+Neha Khan,36,A+,No,Yes,2022-07-26,Tamil Nadu,Coimbatore,Excellent,9236939713,neha.khan410@outlook.com
+Karthik Sharma,76,A+,No,Yes,2023-12-23,Tamil Nadu,Madurai,Average,9069335579,karthik.sharma464@outlook.com
+Arjun Patel,50,O-,No,No,2024-02-02,Karnataka,Hubli,Average,9932360546,arjun.patel182@outlook.com
+Rahul Iyer,77,A+,Yes,No,2022-05-06,Karnataka,Bengaluru,Excellent,9902591380,rahul.iyer503@gmail.com
+Sita Iyer,75,AB-,No,Yes,2023-04-21,Andhra Pradesh,Visakhapatnam,Poor,9100621971,sita.iyer670@gmail.com
+Kiran Gupta,23,A-,No,Yes,2024-01-05,Maharashtra,Mumbai,Good,9927894105,kiran.gupta670@gmail.com
+Pooja Nair,31,AB+,No,Yes,2025-04-25,Andhra Pradesh,Visakhapatnam,Average,9858271740,pooja.nair522@gmail.com
+Manoj Nair,40,O+,No,No,2023-03-11,Andhra Pradesh,Vijayawada,Poor,9550477027,manoj.nair712@gmail.com
+Rahul Gupta,71,AB+,Yes,Yes,2023-09-10,Andhra Pradesh,Vijayawada,Excellent,9468560868,rahul.gupta883@outlook.com
+Vikas Reddy,18,A+,Yes,No,2023-02-05,Maharashtra,Pune,Good,9515421703,vikas.reddy605@yahoo.com
+Sita Nair,38,A-,Yes,Yes,2024-04-16,Andhra Pradesh,Vijayawada,Average,9695343291,sita.nair102@yahoo.com
+Sita Iyer,57,AB+,No,No,2022-04-12,Karnataka,Bengaluru,Poor,9458156442,sita.iyer172@outlook.com
+Rahul Joshi,55,B+,Yes,No,2023-02-26,Tamil Nadu,Coimbatore,Average,9780169354,rahul.joshi637@gmail.com
+Kiran Nair,28,AB-,Yes,Yes,2022-08-07,Karnataka,Hubli,Poor,9527344055,kiran.nair795@outlook.com
+Manoj Joshi,36,A+,No,Yes,2023-10-26,Karnataka,Bengaluru,Poor,9885402661,manoj.joshi551@outlook.com
+Manoj Gupta,70,O-,Yes,No,2022-10-22,Telangana,Hyderabad,Excellent,9877982334,manoj.gupta712@outlook.com
+Divya Singh,46,O+,Yes,Yes,2023-08-01,Andhra Pradesh,Guntur,Average,9597271751,divya.singh867@outlook.com
+Kiran Singh,29,B+,Yes,Yes,2025-07-27,Telangana,Hyderabad,Good,9296853926,kiran.singh177@yahoo.com
+Manoj Patel,44,B+,Yes,Yes,2024-03-17,Andhra Pradesh,Guntur,Average,9900136127,manoj.patel609@gmail.com
+Rahul Patel,79,B-,No,Yes,2024-01-07,Tamil Nadu,Chennai,Good,9778712514,rahul.patel457@outlook.com
+Manoj Khan,47,B-,No,Yes,2025-11-27,Karnataka,Mysuru,Poor,9676945487,manoj.khan628@outlook.com
+Rahul Khan,77,AB-,No,No,2022-06-27,Maharashtra,Pune,Poor,9966441783,rahul.khan397@outlook.com
+Karthik Sharma,40,B+,Yes,Yes,2024-05-08,Tamil Nadu,Coimbatore,Good,9112602473,karthik.sharma879@yahoo.com
+Divya Iyer,37,AB-,Yes,Yes,2024-08-31,Tamil Nadu,Madurai,Excellent,9720256767,divya.iyer227@outlook.com
+Kiran Reddy,72,O-,Yes,Yes,2024-05-29,Tamil Nadu,Coimbatore,Excellent,9919022025,kiran.reddy366@gmail.com
+Karthik Khan,28,A-,Yes,No,2025-11-17,Karnataka,Bengaluru,Poor,9359809274,karthik.khan352@outlook.com
+Sita Gupta,40,O+,Yes,No,2022-08-20,Karnataka,Bengaluru,Poor,9416634103,sita.gupta801@outlook.com
+Manoj Khan,70,AB-,No,Yes,2024-06-02,Telangana,Nizamabad,Excellent,9718597276,manoj.khan896@yahoo.com
+Sita Verma,31,B+,Yes,No,2024-09-25,Karnataka,Bengaluru,Excellent,9575145834,sita.verma784@yahoo.com
+Neha Verma,75,O-,No,Yes,2025-09-30,Tamil Nadu,Coimbatore,Excellent,9442018282,neha.verma43@yahoo.com
+Vikas Joshi,19,B+,Yes,No,2025-11-25,Andhra Pradesh,Vijayawada,Poor,9765563859,vikas.joshi873@gmail.com
+Pooja Joshi,60,AB+,Yes,Yes,2025-08-23,Andhra Pradesh,Vijayawada,Average,9269712664,pooja.joshi677@yahoo.com
+Sita Singh,73,AB+,No,Yes,2024-12-08,Telangana,Warangal,Poor,9233486495,sita.singh679@outlook.com
+Pooja Verma,37,B+,No,Yes,2024-04-08,Tamil Nadu,Chennai,Average,9117232465,pooja.verma784@outlook.com
+Arjun Patel,44,AB-,Yes,No,2023-02-21,Tamil Nadu,Madurai,Poor,9914061228,arjun.patel759@gmail.com
+Pooja Singh,60,O-,No,Yes,2025-06-06,Karnataka,Mysuru,Good,9463760507,pooja.singh49@yahoo.com
+Divya Patel,28,A-,Yes,Yes,2023-10-29,Maharashtra,Pune,Excellent,9579177829,divya.patel49@outlook.com
+Arjun Sharma,63,B-,No,No,2022-08-28,Telangana,Nizamabad,Average,9855926118,arjun.sharma133@outlook.com
+Sita Joshi,31,AB-,Yes,Yes,2025-09-12,Karnataka,Bengaluru,Poor,9187019852,sita.joshi692@gmail.com
+Sita Sharma,45,AB-,Yes,No,2025-11-08,Telangana,Warangal,Poor,9980665639,sita.sharma205@yahoo.com
+Neha Patel,72,A+,No,No,2023-02-04,Andhra Pradesh,Visakhapatnam,Good,9609521968,neha.patel132@yahoo.com
+Karthik Iyer,79,O+,No,Yes,2023-12-12,Tamil Nadu,Chennai,Average,9692751940,karthik.iyer12@outlook.com
+Vikas Sharma,28,AB+,Yes,Yes,2025-04-10,Tamil Nadu,Coimbatore,Average,9285701202,vikas.sharma780@yahoo.com
+Divya Iyer,56,B-,Yes,No,2022-05-09,Maharashtra,Nagpur,Excellent,9581216618,divya.iyer638@yahoo.com
+Manoj Patel,77,O+,Yes,No,2022-12-20,Andhra Pradesh,Visakhapatnam,Good,9515903046,manoj.patel371@outlook.com
+Vikas Gupta,54,AB+,No,Yes,2024-11-22,Maharashtra,Mumbai,Good,9405467849,vikas.gupta821@yahoo.com
+Rahul Joshi,44,O+,Yes,Yes,2024-03-16,Telangana,Nizamabad,Good,9471087064,rahul.joshi805@outlook.com
+Neha Joshi,39,O-,Yes,Yes,2025-07-22,Maharashtra,Nagpur,Poor,9369739105,neha.joshi854@outlook.com
+Divya Joshi,25,O-,No,Yes,2022-02-12,Tamil Nadu,Madurai,Excellent,9942258472,divya.joshi235@outlook.com
+Neha Singh,69,B+,Yes,Yes,2022-10-22,Maharashtra,Mumbai,Good,9292141173,neha.singh440@outlook.com
+Kiran Joshi,61,AB-,No,No,2023-01-27,Andhra Pradesh,Vijayawada,Excellent,9561153650,kiran.joshi147@gmail.com
+Karthik Khan,40,AB+,No,Yes,2022-06-26,Maharashtra,Mumbai,Average,9823075375,karthik.khan609@yahoo.com
+Sita Nair,48,B+,Yes,Yes,2024-11-28,Maharashtra,Pune,Average,9648839677,sita.nair103@outlook.com
+Manoj Iyer,49,A+,Yes,Yes,2022-04-19,Telangana,Warangal,Average,9825653582,manoj.iyer614@yahoo.com
+Sita Sharma,44,O+,No,No,2025-06-25,Telangana,Warangal,Average,9405050408,sita.sharma886@gmail.com
+Rahul Reddy,42,O-,No,No,2022-04-05,Maharashtra,Mumbai,Excellent,9537129361,rahul.reddy737@outlook.com
+Divya Iyer,65,A+,No,Yes,2024-09-27,Andhra Pradesh,Guntur,Excellent,9371063018,divya.iyer186@yahoo.com
+Karthik Joshi,57,O-,No,No,2022-09-30,Maharashtra,Mumbai,Average,9112094390,karthik.joshi183@yahoo.com
+Manoj Patel,46,A+,Yes,Yes,2022-04-18,Andhra Pradesh,Guntur,Good,9873836564,manoj.patel967@outlook.com
+Manoj Singh,80,AB+,Yes,No,2025-11-24,Karnataka,Mysuru,Poor,9437899568,manoj.singh533@yahoo.com
+Karthik Khan,55,AB+,No,Yes,2024-10-01,Maharashtra,Nagpur,Poor,9931515037,karthik.khan685@gmail.com
+Kiran Joshi,36,B+,No,No,2025-10-31,Telangana,Nizamabad,Average,9204793905,kiran.joshi521@outlook.com
+Karthik Khan,76,AB-,No,Yes,2023-04-05,Andhra Pradesh,Guntur,Good,9732430293,karthik.khan524@outlook.com
+Arjun Verma,49,O+,Yes,Yes,2024-12-02,Maharashtra,Mumbai,Excellent,9084148115,arjun.verma986@gmail.com
+Kiran Joshi,50,AB-,Yes,No,2025-10-23,Telangana,Hyderabad,Poor,9807162051,kiran.joshi521@gmail.com
+Karthik Joshi,54,B+,No,Yes,2024-02-21,Karnataka,Mysuru,Excellent,9193258886,karthik.joshi757@gmail.com
+Karthik Reddy,27,B+,Yes,No,2022-12-09,Tamil Nadu,Chennai,Average,9961042768,karthik.reddy59@gmail.com
+Kiran Patel,24,O-,No,Yes,2025-04-26,Tamil Nadu,Chennai,Average,9561575366,kiran.patel455@yahoo.com
+Kiran Verma,26,A+,No,No,2025-09-01,Tamil Nadu,Chennai,Good,9028974963,kiran.verma985@yahoo.com
+Pooja Reddy,18,A+,No,Yes,2025-07-09,Karnataka,Bengaluru,Poor,9097348038,pooja.reddy213@yahoo.com
+Neha Verma,38,O+,Yes,No,2022-09-23,Telangana,Warangal,Good,9550199295,neha.verma772@yahoo.com
+Manoj Joshi,22,B-,Yes,Yes,2023-03-21,Telangana,Hyderabad,Poor,9197997382,manoj.joshi452@yahoo.com
+Vikas Nair,75,B-,Yes,No,2023-09-24,Karnataka,Hubli,Good,9947408539,vikas.nair604@outlook.com
+Sita Reddy,71,O-,Yes,No,2025-11-18,Andhra Pradesh,Visakhapatnam,Excellent,9315169785,sita.reddy464@yahoo.com
+Karthik Gupta,56,A+,Yes,Yes,2022-04-15,Maharashtra,Mumbai,Excellent,9801014407,karthik.gupta151@outlook.com
+Vikas Patel,77,AB-,Yes,No,2023-06-05,Tamil Nadu,Coimbatore,Average,9142329887,vikas.patel923@gmail.com
+Karthik Patel,53,O+,No,Yes,2022-04-02,Telangana,Warangal,Excellent,9323976206,karthik.patel960@gmail.com
+Pooja Verma,39,B+,No,No,2023-07-11,Andhra Pradesh,Guntur,Excellent,9779230057,pooja.verma145@yahoo.com
+Sita Sharma,74,AB+,Yes,Yes,2024-02-02,Andhra Pradesh,Visakhapatnam,Poor,9991650983,sita.sharma806@yahoo.com
+Divya Reddy,64,O+,No,No,2024-07-27,Andhra Pradesh,Guntur,Poor,9450851566,divya.reddy386@outlook.com
+Karthik Sharma,64,AB-,No,No,2024-08-16,Tamil Nadu,Coimbatore,Excellent,9052008185,karthik.sharma427@gmail.com
+Vikas Khan,59,A+,Yes,Yes,2025-11-10,Telangana,Warangal,Poor,9998905756,vikas.khan944@outlook.com
+Rahul Singh,36,AB+,Yes,No,2024-09-17,Tamil Nadu,Chennai,Good,9209812641,rahul.singh311@outlook.com
+Divya Reddy,31,B+,No,No,2025-12-07,Telangana,Hyderabad,Excellent,9109460865,divya.reddy943@gmail.com
+Divya Khan,35,AB+,No,No,2025-08-22,Telangana,Hyderabad,Good,9443346096,divya.khan96@yahoo.com
+Sita Verma,44,A+,No,Yes,2022-02-10,Telangana,Hyderabad,Average,9984342758,sita.verma461@yahoo.com
+Divya Patel,30,AB+,Yes,No,2022-05-21,Tamil Nadu,Coimbatore,Average,9235586494,divya.patel771@outlook.com
+Divya Reddy,27,A+,No,No,2022-10-25,Tamil Nadu,Coimbatore,Poor,9228924393,divya.reddy345@gmail.com
+Vikas Khan,23,AB+,No,No,2024-09-16,Andhra Pradesh,Vijayawada,Good,9947420548,vikas.khan689@outlook.com
+Neha Iyer,47,O-,No,Yes,2022-09-04,Tamil Nadu,Madurai,Good,9503642736,neha.iyer370@gmail.com
+Karthik Singh,36,AB-,Yes,Yes,2025-10-03,Andhra Pradesh,Vijayawada,Poor,9001102167,karthik.singh329@outlook.com
+Manoj Sharma,25,AB-,Yes,Yes,2024-02-12,Maharashtra,Pune,Poor,9521725776,manoj.sharma395@yahoo.com
+Karthik Singh,62,O-,No,No,2022-04-14,Karnataka,Mysuru,Excellent,9684512512,karthik.singh688@gmail.com
+Sita Verma,26,AB-,No,No,2024-06-07,Tamil Nadu,Madurai,Good,9831675667,sita.verma401@yahoo.com
+Neha Khan,70,A-,Yes,No,2025-09-17,Karnataka,Bengaluru,Excellent,9500908394,neha.khan690@gmail.com
+Kiran Reddy,56,A-,Yes,No,2022-08-30,Tamil Nadu,Chennai,Average,9003579675,kiran.reddy581@yahoo.com
+Manoj Iyer,30,A+,No,Yes,2024-02-13,Maharashtra,Mumbai,Excellent,9891985715,manoj.iyer591@gmail.com
+Neha Iyer,47,A-,No,No,2024-11-01,Karnataka,Hubli,Good,9343306945,neha.iyer601@outlook.com
+Manoj Joshi,58,B-,Yes,Yes,2025-08-21,Maharashtra,Nagpur,Good,9720134407,manoj.joshi46@outlook.com
+Arjun Reddy,24,AB+,No,No,2022-10-28,Maharashtra,Nagpur,Average,9864960405,arjun.reddy31@yahoo.com
+Pooja Patel,78,B-,Yes,Yes,2024-10-28,Maharashtra,Nagpur,Poor,9983301560,pooja.patel585@gmail.com
+Divya Nair,45,A+,Yes,Yes,2024-02-13,Telangana,Warangal,Average,9731001784,divya.nair453@gmail.com
+Karthik Patel,24,O+,No,Yes,2024-06-20,Maharashtra,Mumbai,Average,9021697942,karthik.patel269@gmail.com
+Manoj Khan,62,A-,Yes,Yes,2024-11-07,Karnataka,Bengaluru,Good,9355418505,manoj.khan540@gmail.com
+Neha Joshi,66,A+,No,No,2025-11-25,Karnataka,Hubli,Average,9852696117,neha.joshi335@outlook.com
+Manoj Reddy,52,O+,Yes,Yes,2025-08-14,Andhra Pradesh,Guntur,Excellent,9766473339,manoj.reddy496@gmail.com
+Karthik Khan,55,B+,No,No,2022-05-14,Karnataka,Bengaluru,Excellent,9852147303,karthik.khan943@outlook.com
+Manoj Verma,62,A+,No,Yes,2022-09-28,Tamil Nadu,Coimbatore,Average,9361649739,manoj.verma36@yahoo.com
+Neha Verma,64,O-,Yes,Yes,2023-11-11,Karnataka,Bengaluru,Poor,9833900932,neha.verma657@yahoo.com
+Divya Gupta,49,AB-,No,No,2023-11-18,Telangana,Nizamabad,Excellent,9450950479,divya.gupta570@gmail.com
+Divya Reddy,66,AB-,Yes,Yes,2025-01-29,Maharashtra,Mumbai,Excellent,9966904371,divya.reddy482@gmail.com
+Divya Nair,32,O-,No,No,2023-05-19,Maharashtra,Nagpur,Excellent,9902806220,divya.nair30@gmail.com
+Manoj Joshi,55,A+,Yes,Yes,2025-07-12,Maharashtra,Nagpur,Good,9847650718,manoj.joshi751@gmail.com
+Arjun Reddy,24,AB-,No,Yes,2023-12-20,Tamil Nadu,Coimbatore,Average,9082774217,arjun.reddy264@yahoo.com
+Karthik Gupta,47,A+,Yes,Yes,2023-04-27,Karnataka,Bengaluru,Good,9727703530,karthik.gupta196@outlook.com
+Rahul Joshi,72,AB+,No,No,2022-08-04,Andhra Pradesh,Vijayawada,Excellent,9722476260,rahul.joshi886@gmail.com
+Divya Khan,28,A-,Yes,Yes,2024-08-01,Telangana,Hyderabad,Excellent,9200791735,divya.khan822@outlook.com
+Divya Khan,70,O+,Yes,Yes,2022-11-16,Andhra Pradesh,Vijayawada,Good,9844857646,divya.khan570@yahoo.com
+Neha Singh,54,O+,Yes,No,2022-03-16,Maharashtra,Nagpur,Poor,9526167567,neha.singh116@gmail.com
+Karthik Nair,34,AB+,No,Yes,2024-08-25,Karnataka,Mysuru,Average,9972345573,karthik.nair871@gmail.com
+Pooja Patel,38,B-,Yes,No,2024-02-14,Telangana,Nizamabad,Average,9739770553,pooja.patel321@yahoo.com
+Vikas Joshi,18,A-,Yes,No,2023-10-19,Karnataka,Bengaluru,Poor,9222839987,vikas.joshi528@gmail.com
+Arjun Gupta,27,AB+,No,No,2024-01-13,Telangana,Nizamabad,Good,9144207769,arjun.gupta802@yahoo.com
+Kiran Gupta,22,B-,No,No,2022-11-16,Maharashtra,Nagpur,Poor,9982334584,kiran.gupta440@gmail.com
+Vikas Verma,40,B+,Yes,No,2023-10-15,Andhra Pradesh,Guntur,Average,9282762280,vikas.verma16@outlook.com
+Arjun Nair,54,O+,Yes,No,2024-01-20,Karnataka,Hubli,Excellent,9441883115,arjun.nair284@outlook.com
+Neha Khan,71,A-,Yes,No,2022-04-09,Maharashtra,Pune,Good,9858268285,neha.khan466@outlook.com
+Manoj Joshi,47,B-,No,No,2022-11-13,Andhra Pradesh,Vijayawada,Excellent,9519077659,manoj.joshi313@yahoo.com
+Rahul Joshi,47,AB-,No,No,2023-12-12,Tamil Nadu,Chennai,Excellent,9845487384,rahul.joshi257@yahoo.com
+Rahul Gupta,55,O-,Yes,Yes,2022-08-05,Maharashtra,Pune,Average,9027717629,rahul.gupta415@gmail.com
+Divya Singh,26,O+,Yes,Yes,2023-07-12,Karnataka,Mysuru,Excellent,9145786151,divya.singh135@outlook.com
+Rahul Patel,43,AB+,No,No,2025-11-20,Karnataka,Mysuru,Poor,9767642042,rahul.patel269@outlook.com
+Arjun Iyer,52,A-,No,No,2025-01-27,Andhra Pradesh,Vijayawada,Poor,9802805235,arjun.iyer750@yahoo.com
+Rahul Reddy,38,AB+,Yes,No,2022-04-02,Karnataka,Mysuru,Average,9991670512,rahul.reddy88@yahoo.com
+Neha Khan,66,B+,Yes,No,2024-05-15,Karnataka,Bengaluru,Poor,9287052412,neha.khan432@outlook.com
+Manoj Singh,44,A-,Yes,No,2023-12-03,Andhra Pradesh,Vijayawada,Poor,9641118001,manoj.singh498@gmail.com
+Pooja Verma,46,O-,Yes,No,2022-01-21,Tamil Nadu,Madurai,Poor,9586395463,pooja.verma296@outlook.com
+Divya Nair,34,AB-,Yes,Yes,2022-02-11,Karnataka,Hubli,Average,9021086795,divya.nair218@gmail.com
+Pooja Joshi,50,B+,No,No,2025-02-16,Maharashtra,Nagpur,Average,9625837418,pooja.joshi139@outlook.com
+Rahul Gupta,56,O-,Yes,Yes,2022-12-26,Andhra Pradesh,Visakhapatnam,Poor,9160180034,rahul.gupta483@gmail.com
+Rahul Gupta,62,B-,No,No,2024-11-12,Andhra Pradesh,Guntur,Average,9860985965,rahul.gupta465@gmail.com
+Arjun Khan,76,AB+,No,Yes,2025-11-02,Karnataka,Mysuru,Excellent,9348784053,arjun.khan486@yahoo.com
+Rahul Gupta,29,AB+,Yes,No,2022-01-03,Karnataka,Hubli,Average,9703374208,rahul.gupta549@gmail.com
+Kiran Singh,46,B+,Yes,No,2023-12-04,Karnataka,Mysuru,Average,9637748618,kiran.singh263@gmail.com
+Vikas Patel,43,O+,No,Yes,2023-10-24,Karnataka,Hubli,Good,9430876594,vikas.patel180@yahoo.com
+Vikas Sharma,52,AB-,Yes,Yes,2022-10-05,Maharashtra,Mumbai,Poor,9785265813,vikas.sharma853@yahoo.com
+Kiran Gupta,47,AB+,No,No,2022-09-21,Telangana,Hyderabad,Good,9887650287,kiran.gupta551@yahoo.com
+Karthik Singh,29,A+,Yes,Yes,2022-10-23,Karnataka,Hubli,Average,9102232187,karthik.singh669@yahoo.com
+Neha Reddy,79,AB+,Yes,Yes,2025-11-14,Andhra Pradesh,Guntur,Average,9786759649,neha.reddy879@gmail.com
+Neha Verma,52,A+,No,No,2023-02-01,Andhra Pradesh,Guntur,Excellent,9907011319,neha.verma863@yahoo.com
+Arjun Verma,26,B+,Yes,No,2024-02-18,Maharashtra,Nagpur,Poor,9435039694,arjun.verma22@outlook.com
+Kiran Khan,41,A+,Yes,No,2022-04-20,Karnataka,Hubli,Good,9006989690,kiran.khan28@yahoo.com
+Neha Reddy,32,B+,No,No,2023-03-18,Maharashtra,Nagpur,Average,9242580301,neha.reddy900@yahoo.com
+Rahul Joshi,75,A-,No,No,2025-03-10,Telangana,Nizamabad,Excellent,9651187699,rahul.joshi284@gmail.com
+Divya Sharma,50,AB+,No,Yes,2025-03-23,Karnataka,Hubli,Good,9578977411,divya.sharma128@yahoo.com
+Kiran Reddy,56,AB-,No,No,2025-03-15,Karnataka,Mysuru,Good,9671878584,kiran.reddy335@outlook.com
+Pooja Reddy,75,A-,No,No,2023-03-04,Karnataka,Mysuru,Good,9817344470,pooja.reddy79@outlook.com
+Manoj Nair,55,B+,No,No,2022-02-03,Tamil Nadu,Chennai,Good,9080717052,manoj.nair633@gmail.com
+Divya Patel,44,O+,Yes,No,2022-01-25,Telangana,Hyderabad,Poor,9481118933,divya.patel981@yahoo.com
+Kiran Patel,29,O+,Yes,No,2023-10-25,Tamil Nadu,Madurai,Average,9546147049,kiran.patel332@yahoo.com
+Neha Patel,36,A+,No,No,2023-10-11,Karnataka,Mysuru,Average,9851321096,neha.patel209@yahoo.com
+Kiran Joshi,57,A-,No,No,2022-07-22,Maharashtra,Mumbai,Average,9689102422,kiran.joshi902@gmail.com
+Pooja Singh,61,AB+,Yes,No,2024-11-01,Maharashtra,Pune,Poor,9222854984,pooja.singh262@yahoo.com
+Karthik Khan,57,A+,Yes,Yes,2022-07-06,Telangana,Nizamabad,Average,9051684814,karthik.khan75@outlook.com
+Divya Joshi,68,O-,Yes,No,2023-01-11,Tamil Nadu,Coimbatore,Excellent,9454351116,divya.joshi646@yahoo.com
+Manoj Verma,63,A-,Yes,Yes,2022-08-27,Tamil Nadu,Madurai,Average,9672166609,manoj.verma796@yahoo.com
+Arjun Joshi,28,A-,No,No,2022-10-01,Maharashtra,Nagpur,Poor,9607502110,arjun.joshi249@yahoo.com
+Vikas Verma,74,AB-,No,No,2025-06-10,Tamil Nadu,Chennai,Poor,9671839241,vikas.verma215@yahoo.com
+Rahul Verma,75,A-,No,Yes,2022-07-18,Tamil Nadu,Coimbatore,Average,9103904140,rahul.verma510@gmail.com
+Kiran Joshi,53,AB-,No,Yes,2025-08-27,Karnataka,Hubli,Poor,9997020939,kiran.joshi780@outlook.com
+Rahul Iyer,80,AB-,Yes,Yes,2025-09-19,Tamil Nadu,Coimbatore,Good,9398581759,rahul.iyer78@yahoo.com
+Karthik Verma,76,B+,Yes,Yes,2025-03-06,Telangana,Nizamabad,Poor,9227174508,karthik.verma539@gmail.com
+Neha Verma,37,AB+,Yes,Yes,2022-10-25,Telangana,Warangal,Good,9219442226,neha.verma933@gmail.com
+Manoj Sharma,34,O-,Yes,No,2022-04-30,Telangana,Nizamabad,Poor,9975458661,manoj.sharma278@gmail.com
+Divya Singh,73,O+,Yes,No,2025-06-20,Andhra Pradesh,Vijayawada,Good,9814985697,divya.singh314@outlook.com
+Rahul Singh,61,AB-,No,No,2025-02-04,Andhra Pradesh,Vijayawada,Average,9451939169,rahul.singh181@gmail.com
+Pooja Gupta,57,B+,No,No,2023-03-31,Telangana,Warangal,Poor,9630809743,pooja.gupta739@yahoo.com
+Sita Patel,62,B-,Yes,No,2022-01-10,Tamil Nadu,Chennai,Good,9493814772,sita.patel563@yahoo.com
+Kiran Sharma,22,A-,No,No,2022-08-28,Maharashtra,Pune,Excellent,9859713489,kiran.sharma721@yahoo.com
+Kiran Patel,33,AB+,Yes,No,2022-09-29,Telangana,Hyderabad,Average,9466454944,kiran.patel788@yahoo.com
+Karthik Gupta,41,AB-,No,No,2023-06-25,Andhra Pradesh,Guntur,Poor,9446298048,karthik.gupta407@yahoo.com
+Arjun Khan,24,A-,No,Yes,2024-04-06,Andhra Pradesh,Guntur,Average,9536218902,arjun.khan907@outlook.com
+Pooja Joshi,18,B-,Yes,No,2023-07-30,Tamil Nadu,Chennai,Poor,9217934571,pooja.joshi232@gmail.com
+Rahul Reddy,60,A-,Yes,No,2025-10-14,Telangana,Hyderabad,Average,9362706119,rahul.reddy955@yahoo.com
+Pooja Reddy,70,A-,No,Yes,2022-09-21,Karnataka,Bengaluru,Average,9516418539,pooja.reddy624@outlook.com
+Divya Joshi,53,AB+,No,No,2022-11-30,Tamil Nadu,Chennai,Excellent,9982161098,divya.joshi819@yahoo.com
+Pooja Singh,75,B-,No,Yes,2025-11-08,Andhra Pradesh,Vijayawada,Average,9736243023,pooja.singh978@outlook.com
+Vikas Sharma,60,A+,Yes,No,2022-11-24,Maharashtra,Pune,Excellent,9852346817,vikas.sharma167@gmail.com
+Pooja Reddy,58,A-,No,No,2025-11-07,Karnataka,Mysuru,Average,9463179730,pooja.reddy137@outlook.com
+Pooja Khan,45,B-,Yes,No,2023-06-07,Maharashtra,Nagpur,Average,9454480132,pooja.khan387@outlook.com
+Arjun Nair,71,AB-,Yes,Yes,2025-07-28,Tamil Nadu,Madurai,Excellent,9798517059,arjun.nair677@outlook.com
+Sita Reddy,76,A+,Yes,Yes,2022-10-17,Karnataka,Hubli,Average,9534133126,sita.reddy157@yahoo.com
+Karthik Patel,19,A-,No,Yes,2024-04-18,Karnataka,Bengaluru,Excellent,9007115064,karthik.patel897@outlook.com
+Rahul Khan,49,A-,Yes,No,2024-02-28,Telangana,Hyderabad,Average,9837821571,rahul.khan452@outlook.com
+Kiran Verma,52,A-,Yes,No,2023-08-08,Tamil Nadu,Coimbatore,Excellent,9114286939,kiran.verma466@gmail.com
+Karthik Nair,38,A+,No,Yes,2025-04-15,Telangana,Nizamabad,Excellent,9174922403,karthik.nair161@yahoo.com
+Rahul Iyer,47,AB-,Yes,No,2023-11-15,Andhra Pradesh,Guntur,Excellent,9254470623,rahul.iyer835@yahoo.com
+Divya Iyer,23,AB+,No,No,2023-03-01,Karnataka,Mysuru,Good,9635746103,divya.iyer736@gmail.com
+Sita Iyer,22,O+,Yes,No,2025-11-07,Karnataka,Hubli,Excellent,9658004716,sita.iyer579@outlook.com
+Vikas Reddy,40,AB+,Yes,Yes,2024-07-27,Andhra Pradesh,Vijayawada,Excellent,9000703546,vikas.reddy157@outlook.com
+Pooja Patel,54,AB-,No,Yes,2024-05-24,Andhra Pradesh,Guntur,Poor,9176738637,pooja.patel480@outlook.com
+Karthik Sharma,68,B-,No,No,2025-09-20,Telangana,Warangal,Average,9609889151,karthik.sharma149@yahoo.com
+Rahul Khan,55,A-,No,No,2022-11-01,Karnataka,Hubli,Poor,9199964915,rahul.khan909@gmail.com
+Rahul Gupta,35,AB-,Yes,Yes,2024-08-20,Maharashtra,Mumbai,Average,9965448415,rahul.gupta477@gmail.com
+Manoj Reddy,22,A-,Yes,Yes,2022-09-25,Andhra Pradesh,Visakhapatnam,Poor,9465009333,manoj.reddy255@yahoo.com
+Rahul Reddy,51,B+,No,Yes,2022-10-22,Telangana,Nizamabad,Good,9607751779,rahul.reddy473@gmail.com
+Sita Verma,54,A-,No,No,2022-07-10,Telangana,Nizamabad,Good,9940865613,sita.verma644@yahoo.com
+Neha Khan,69,B-,Yes,Yes,2025-03-07,Maharashtra,Pune,Excellent,9186492371,neha.khan93@gmail.com
+Arjun Iyer,27,O-,Yes,No,2023-02-14,Tamil Nadu,Madurai,Average,9573111985,arjun.iyer116@yahoo.com
+Arjun Patel,48,B+,No,No,2024-06-06,Andhra Pradesh,Visakhapatnam,Poor,9697717556,arjun.patel642@yahoo.com
+Arjun Nair,58,B-,Yes,No,2024-08-31,Maharashtra,Pune,Excellent,9253842088,arjun.nair634@outlook.com
+Karthik Joshi,62,B+,Yes,No,2024-06-13,Karnataka,Mysuru,Good,9774913438,karthik.joshi541@outlook.com
+Karthik Iyer,28,A+,Yes,No,2025-09-16,Tamil Nadu,Madurai,Excellent,9256563286,karthik.iyer549@gmail.com
+Sita Gupta,26,AB-,Yes,Yes,2022-08-31,Karnataka,Mysuru,Excellent,9910526677,sita.gupta800@yahoo.com
+Arjun Gupta,65,AB-,No,Yes,2022-02-17,Tamil Nadu,Chennai,Poor,9776241787,arjun.gupta782@outlook.com
+Vikas Gupta,54,O-,No,Yes,2023-05-04,Tamil Nadu,Coimbatore,Average,9437769844,vikas.gupta29@yahoo.com
+Divya Singh,53,AB+,No,No,2022-10-03,Tamil Nadu,Chennai,Poor,9964774468,divya.singh934@yahoo.com
+Manoj Gupta,57,B+,Yes,No,2025-11-18,Andhra Pradesh,Guntur,Good,9987004841,manoj.gupta72@gmail.com
+Vikas Verma,51,A-,Yes,Yes,2024-02-14,Tamil Nadu,Chennai,Good,9211832987,vikas.verma574@yahoo.com
+Arjun Khan,40,B+,No,Yes,2022-03-30,Karnataka,Bengaluru,Poor,9875699007,arjun.khan998@gmail.com
+Manoj Iyer,47,O-,No,No,2022-12-02,Tamil Nadu,Madurai,Good,9545545679,manoj.iyer198@outlook.com
+Karthik Nair,71,A+,No,No,2022-12-06,Andhra Pradesh,Visakhapatnam,Excellent,9530298304,karthik.nair374@yahoo.com
+Divya Sharma,76,A+,No,No,2023-12-23,Maharashtra,Nagpur,Average,9218764169,divya.sharma785@yahoo.com
+Karthik Khan,22,A+,No,No,2022-02-12,Tamil Nadu,Chennai,Average,9918002525,karthik.khan401@yahoo.com
+Vikas Nair,32,AB+,No,No,2024-12-14,Maharashtra,Nagpur,Average,9759420908,vikas.nair5@gmail.com
+Vikas Nair,67,B-,Yes,No,2022-06-09,Telangana,Warangal,Good,9443926305,vikas.nair607@gmail.com
+Karthik Reddy,62,A-,Yes,Yes,2023-02-14,Karnataka,Mysuru,Good,9598650241,karthik.reddy430@yahoo.com
+Rahul Reddy,35,O+,Yes,Yes,2023-04-28,Telangana,Warangal,Poor,9560584861,rahul.reddy383@yahoo.com
+Kiran Sharma,36,O+,Yes,No,2023-08-13,Maharashtra,Mumbai,Poor,9311096794,kiran.sharma922@outlook.com
+Rahul Patel,68,A+,No,No,2022-01-15,Telangana,Hyderabad,Poor,9687168838,rahul.patel859@gmail.com
+Manoj Gupta,66,A+,Yes,No,2023-02-23,Telangana,Warangal,Excellent,9258056450,manoj.gupta903@yahoo.com
+Neha Nair,64,O-,Yes,No,2024-03-08,Telangana,Nizamabad,Poor,9162216836,neha.nair733@yahoo.com
+Kiran Sharma,25,A+,No,No,2025-07-18,Maharashtra,Nagpur,Excellent,9051345749,kiran.sharma47@gmail.com
+Pooja Patel,60,AB-,Yes,Yes,2025-04-15,Andhra Pradesh,Vijayawada,Good,9877571380,pooja.patel768@gmail.com
+Arjun Singh,35,O+,No,Yes,2023-08-18,Maharashtra,Pune,Excellent,9128368625,arjun.singh627@outlook.com
+Kiran Verma,40,O-,Yes,No,2022-04-13,Karnataka,Mysuru,Good,9464046953,kiran.verma7@yahoo.com
+Neha Reddy,53,A-,Yes,Yes,2022-11-24,Karnataka,Hubli,Poor,9647481132,neha.reddy212@yahoo.com
+Karthik Gupta,66,B+,No,Yes,2024-12-06,Maharashtra,Mumbai,Average,9995661770,karthik.gupta442@outlook.com
+Neha Singh,70,B-,No,Yes,2024-04-29,Karnataka,Mysuru,Poor,9365427122,neha.singh988@outlook.com
+Karthik Khan,38,AB-,Yes,Yes,2023-07-01,Tamil Nadu,Madurai,Good,9972474334,karthik.khan429@yahoo.com
+Manoj Gupta,76,A+,No,No,2022-04-15,Tamil Nadu,Chennai,Poor,9978146569,manoj.gupta518@outlook.com
+Kiran Iyer,34,O-,Yes,No,2022-09-14,Maharashtra,Nagpur,Poor,9758608568,kiran.iyer907@outlook.com
+Arjun Sharma,70,A-,Yes,No,2023-07-16,Tamil Nadu,Madurai,Average,9931003105,arjun.sharma15@outlook.com
+Arjun Iyer,53,O+,Yes,No,2024-07-03,Maharashtra,Mumbai,Average,9052706691,arjun.iyer24@yahoo.com
+Pooja Singh,80,A+,Yes,Yes,2022-03-02,Tamil Nadu,Coimbatore,Poor,9536817175,pooja.singh663@outlook.com
+Arjun Gupta,76,O+,No,Yes,2022-08-27,Maharashtra,Pune,Excellent,9125201890,arjun.gupta19@outlook.com
+Manoj Sharma,30,O-,No,No,2024-02-14,Andhra Pradesh,Visakhapatnam,Average,9533233326,manoj.sharma270@outlook.com
+Manoj Iyer,63,B-,No,Yes,2024-05-21,Tamil Nadu,Madurai,Good,9378140347,manoj.iyer567@outlook.com
+Rahul Iyer,26,O+,No,Yes,2022-12-01,Tamil Nadu,Coimbatore,Average,9749043854,rahul.iyer918@gmail.com
+Pooja Singh,20,O-,Yes,Yes,2024-07-16,Andhra Pradesh,Visakhapatnam,Poor,9313686769,pooja.singh976@outlook.com
+Divya Verma,46,AB-,No,No,2024-04-03,Tamil Nadu,Coimbatore,Average,9440872254,divya.verma446@yahoo.com
+Arjun Singh,66,AB-,Yes,Yes,2025-01-09,Telangana,Nizamabad,Good,9458671430,arjun.singh652@gmail.com
+Divya Gupta,44,B+,Yes,Yes,2025-05-21,Maharashtra,Nagpur,Average,9287011623,divya.gupta246@gmail.com
+Vikas Sharma,27,AB-,No,Yes,2024-12-19,Karnataka,Bengaluru,Excellent,9005784460,vikas.sharma920@yahoo.com
+Manoj Khan,53,AB+,No,Yes,2025-11-04,Andhra Pradesh,Guntur,Average,9579730933,manoj.khan996@outlook.com
+Manoj Khan,65,A-,Yes,No,2024-02-01,Telangana,Warangal,Average,9596232714,manoj.khan334@gmail.com
+Divya Singh,53,AB-,Yes,Yes,2023-11-26,Tamil Nadu,Coimbatore,Good,9773214238,divya.singh229@outlook.com
+Rahul Patel,42,B-,Yes,Yes,2022-08-13,Maharashtra,Nagpur,Good,9040685148,rahul.patel769@gmail.com
+Rahul Nair,28,O+,No,Yes,2024-01-16,Tamil Nadu,Chennai,Excellent,9789385704,rahul.nair903@gmail.com
+Vikas Sharma,80,A+,No,No,2023-01-22,Maharashtra,Mumbai,Poor,9833379835,vikas.sharma583@yahoo.com
+Rahul Iyer,22,A+,Yes,No,2024-07-31,Andhra Pradesh,Guntur,Good,9787210993,rahul.iyer168@gmail.com
+Arjun Patel,79,A-,No,No,2025-06-24,Karnataka,Bengaluru,Poor,9399189821,arjun.patel39@yahoo.com
+Manoj Nair,58,O-,Yes,No,2024-06-09,Karnataka,Bengaluru,Poor,9732113550,manoj.nair460@yahoo.com
+Vikas Patel,48,O-,Yes,No,2023-10-02,Maharashtra,Mumbai,Average,9890132130,vikas.patel146@gmail.com
+Rahul Nair,26,A-,Yes,Yes,2022-07-26,Karnataka,Bengaluru,Poor,9476733920,rahul.nair980@yahoo.com
+Arjun Iyer,45,B-,No,Yes,2022-04-09,Karnataka,Hubli,Average,9892970581,arjun.iyer410@gmail.com
+Kiran Nair,34,B-,Yes,No,2025-01-16,Andhra Pradesh,Guntur,Excellent,9121387210,kiran.nair377@yahoo.com
+Neha Joshi,53,B+,Yes,Yes,2022-12-18,Tamil Nadu,Coimbatore,Average,9834340774,neha.joshi237@yahoo.com
+Manoj Joshi,75,AB+,Yes,Yes,2022-09-06,Andhra Pradesh,Vijayawada,Good,9491473088,manoj.joshi91@outlook.com
+Arjun Singh,59,B+,No,Yes,2024-10-06,Karnataka,Mysuru,Poor,9480266907,arjun.singh770@yahoo.com
+Divya Joshi,41,O+,No,Yes,2024-02-08,Maharashtra,Mumbai,Average,9260497161,divya.joshi384@outlook.com
+Neha Verma,53,O-,Yes,Yes,2022-03-09,Maharashtra,Nagpur,Good,9964925648,neha.verma765@yahoo.com
+Vikas Nair,62,O-,No,Yes,2023-06-23,Maharashtra,Nagpur,Good,9513115209,vikas.nair567@gmail.com
+Arjun Gupta,74,O+,Yes,No,2025-01-18,Tamil Nadu,Chennai,Poor,9877400860,arjun.gupta299@yahoo.com
+Neha Khan,77,B+,No,No,2023-11-28,Telangana,Hyderabad,Poor,9478631039,neha.khan753@outlook.com
+Manoj Patel,37,B+,Yes,No,2022-10-01,Karnataka,Mysuru,Good,9250610749,manoj.patel851@gmail.com
+Arjun Reddy,65,A-,No,Yes,2024-05-17,Tamil Nadu,Coimbatore,Excellent,9934461384,arjun.reddy979@yahoo.com
+Rahul Joshi,78,A-,No,Yes,2024-01-23,Maharashtra,Pune,Good,9714005353,rahul.joshi109@outlook.com
+Divya Iyer,47,O-,Yes,Yes,2025-04-30,Maharashtra,Mumbai,Average,9184613365,divya.iyer421@gmail.com
+Kiran Khan,51,B-,No,No,2022-02-03,Telangana,Warangal,Excellent,9887832783,kiran.khan251@yahoo.com
+Pooja Joshi,29,O-,No,Yes,2025-09-23,Tamil Nadu,Chennai,Average,9538972678,pooja.joshi323@gmail.com
+Karthik Verma,79,O+,No,Yes,2022-03-29,Andhra Pradesh,Guntur,Good,9140838523,karthik.verma687@gmail.com
+Kiran Gupta,39,AB+,No,Yes,2024-05-11,Telangana,Warangal,Average,9878232378,kiran.gupta840@outlook.com
+Neha Joshi,78,AB+,No,No,2025-01-11,Andhra Pradesh,Vijayawada,Poor,9022648175,neha.joshi828@yahoo.com
+Rahul Joshi,47,B-,No,Yes,2024-03-31,Andhra Pradesh,Vijayawada,Poor,9197358262,rahul.joshi314@outlook.com
+Neha Sharma,60,B+,Yes,No,2023-11-09,Karnataka,Hubli,Poor,9108305955,neha.sharma476@yahoo.com
+Arjun Khan,23,A+,Yes,No,2025-05-06,Karnataka,Mysuru,Poor,9433369664,arjun.khan43@gmail.com
+Pooja Sharma,27,AB-,No,No,2025-10-09,Maharashtra,Nagpur,Poor,9700098542,pooja.sharma335@gmail.com
+Divya Singh,70,O+,No,No,2024-04-20,Tamil Nadu,Coimbatore,Excellent,9185988132,divya.singh223@yahoo.com
+Pooja Joshi,40,B-,No,Yes,2025-11-16,Telangana,Warangal,Average,9021552261,pooja.joshi709@gmail.com
+Vikas Gupta,79,AB+,No,No,2022-04-30,Telangana,Nizamabad,Poor,9027636138,vikas.gupta964@outlook.com
+Rahul Sharma,21,AB-,Yes,No,2022-05-25,Tamil Nadu,Coimbatore,Excellent,9076566744,rahul.sharma746@outlook.com
+Divya Reddy,61,B+,Yes,No,2022-07-07,Maharashtra,Pune,Poor,9886712924,divya.reddy858@yahoo.com
+Vikas Sharma,42,B-,Yes,Yes,2023-09-01,Telangana,Nizamabad,Poor,9192580846,vikas.sharma497@outlook.com
+Neha Gupta,66,AB-,No,Yes,2024-02-29,Andhra Pradesh,Visakhapatnam,Average,9285956289,neha.gupta274@gmail.com
+Neha Patel,48,O+,Yes,No,2024-01-09,Telangana,Warangal,Excellent,9615680050,neha.patel338@yahoo.com
+Kiran Patel,42,A-,No,No,2023-12-19,Telangana,Hyderabad,Good,9193972620,kiran.patel542@outlook.com
+Karthik Nair,38,AB-,No,No,2023-08-06,Telangana,Nizamabad,Average,9013587225,karthik.nair303@outlook.com
+Vikas Patel,20,O+,Yes,No,2022-10-13,Tamil Nadu,Coimbatore,Poor,9392037126,vikas.patel736@gmail.com
+Neha Reddy,27,AB+,No,No,2024-12-01,Maharashtra,Nagpur,Good,9563770099,neha.reddy306@outlook.com
+Manoj Joshi,27,AB+,No,No,2024-12-11,Karnataka,Hubli,Average,9022747463,manoj.joshi782@gmail.com
+Vikas Nair,28,AB-,Yes,No,2022-04-03,Karnataka,Bengaluru,Average,9709773904,vikas.nair611@yahoo.com
+Sita Sharma,71,O+,Yes,Yes,2022-01-21,Maharashtra,Pune,Good,9445078869,sita.sharma24@outlook.com
+Manoj Gupta,48,A-,Yes,Yes,2024-10-19,Karnataka,Hubli,Good,9428607010,manoj.gupta371@gmail.com
+Arjun Gupta,33,A-,No,No,2023-11-28,Telangana,Nizamabad,Excellent,9870180645,arjun.gupta389@outlook.com
+Pooja Nair,74,AB+,Yes,No,2024-07-02,Andhra Pradesh,Vijayawada,Poor,9200555986,pooja.nair366@outlook.com
+Manoj Sharma,30,B+,Yes,Yes,2022-03-01,Karnataka,Hubli,Good,9009207875,manoj.sharma673@gmail.com
+Divya Joshi,26,B+,No,No,2024-11-14,Karnataka,Hubli,Average,9881386607,divya.joshi61@gmail.com
+Neha Singh,68,AB+,Yes,No,2022-07-08,Andhra Pradesh,Guntur,Poor,9651141341,neha.singh771@yahoo.com
+Kiran Khan,55,B-,Yes,No,2025-11-05,Maharashtra,Nagpur,Poor,9375864258,kiran.khan165@yahoo.com
+Divya Verma,37,O-,No,No,2025-02-05,Karnataka,Bengaluru,Excellent,9180722005,divya.verma891@yahoo.com
+Pooja Verma,50,AB+,No,Yes,2025-04-13,Karnataka,Bengaluru,Poor,9317224200,pooja.verma236@gmail.com
+Divya Sharma,57,A+,No,Yes,2023-11-11,Andhra Pradesh,Guntur,Good,9170273018,divya.sharma754@outlook.com
+Arjun Verma,50,A-,Yes,Yes,2023-09-18,Tamil Nadu,Coimbatore,Average,9148643846,arjun.verma727@outlook.com
+Manoj Patel,62,A+,No,No,2025-05-21,Maharashtra,Pune,Poor,9040024471,manoj.patel236@yahoo.com
+Sita Patel,31,B-,No,Yes,2022-04-12,Karnataka,Hubli,Good,9061243154,sita.patel200@outlook.com
+Vikas Sharma,19,A-,Yes,No,2025-03-13,Karnataka,Hubli,Average,9031846637,vikas.sharma150@outlook.com
+Neha Sharma,50,AB+,Yes,No,2025-03-05,Tamil Nadu,Chennai,Average,9655995360,neha.sharma24@outlook.com
+Neha Joshi,70,O-,No,No,2025-02-20,Karnataka,Bengaluru,Excellent,9793710138,neha.joshi901@outlook.com
+Rahul Joshi,27,O+,Yes,Yes,2023-03-16,Maharashtra,Nagpur,Average,9319972635,rahul.joshi963@outlook.com
+Karthik Reddy,71,O-,No,No,2025-04-22,Telangana,Nizamabad,Excellent,9393328047,karthik.reddy234@gmail.com
+Divya Sharma,54,O+,Yes,No,2023-03-03,Tamil Nadu,Chennai,Poor,9640302758,divya.sharma544@outlook.com
+Vikas Joshi,72,AB-,Yes,No,2022-02-27,Telangana,Hyderabad,Good,9474092249,vikas.joshi103@outlook.com
+Sita Verma,44,A-,Yes,Yes,2022-10-07,Maharashtra,Pune,Poor,9024405561,sita.verma593@gmail.com
+Vikas Iyer,54,AB-,Yes,Yes,2022-03-12,Karnataka,Bengaluru,Good,9423770363,vikas.iyer460@yahoo.com
+Divya Gupta,42,AB+,No,Yes,2022-08-03,Tamil Nadu,Coimbatore,Poor,9245102878,divya.gupta20@outlook.com
+Pooja Sharma,22,AB+,Yes,Yes,2024-07-21,Telangana,Hyderabad,Average,9422364905,pooja.sharma272@outlook.com
+Neha Sharma,53,A-,Yes,Yes,2025-11-20,Andhra Pradesh,Visakhapatnam,Poor,9714065750,neha.sharma175@gmail.com
+Pooja Singh,31,AB-,Yes,Yes,2025-03-11,Karnataka,Bengaluru,Poor,9385026905,pooja.singh657@yahoo.com
+Karthik Nair,40,O-,No,No,2022-03-17,Andhra Pradesh,Guntur,Excellent,9153533345,karthik.nair962@outlook.com
+Rahul Gupta,20,O-,Yes,Yes,2025-01-23,Karnataka,Bengaluru,Excellent,9569630945,rahul.gupta166@yahoo.com
+Rahul Patel,68,O-,No,Yes,2023-03-12,Maharashtra,Pune,Average,9100700406,rahul.patel866@yahoo.com
+Arjun Joshi,52,O+,No,No,2022-02-20,Karnataka,Bengaluru,Excellent,9202190690,arjun.joshi347@gmail.com
+Kiran Iyer,20,A+,Yes,No,2025-07-24,Tamil Nadu,Coimbatore,Excellent,9309658743,kiran.iyer926@outlook.com
+Pooja Iyer,77,O-,No,Yes,2022-06-09,Maharashtra,Mumbai,Poor,9678095880,pooja.iyer250@outlook.com
+Manoj Gupta,69,A+,Yes,No,2022-07-02,Karnataka,Mysuru,Excellent,9813181614,manoj.gupta525@yahoo.com
+Pooja Patel,31,AB-,No,No,2025-07-20,Maharashtra,Mumbai,Average,9750630004,pooja.patel202@yahoo.com
+Divya Reddy,30,AB-,No,Yes,2025-09-04,Karnataka,Bengaluru,Good,9682943202,divya.reddy624@gmail.com
+Arjun Gupta,35,AB-,No,Yes,2022-05-14,Telangana,Hyderabad,Poor,9885716953,arjun.gupta939@gmail.com
+Pooja Nair,19,AB+,No,No,2023-05-23,Andhra Pradesh,Vijayawada,Average,9558299020,pooja.nair548@yahoo.com
+Sita Khan,58,AB-,No,Yes,2022-04-24,Andhra Pradesh,Vijayawada,Excellent,9800756072,sita.khan22@gmail.com
+Manoj Gupta,28,AB+,No,Yes,2024-11-29,Karnataka,Mysuru,Excellent,9087492752,manoj.gupta604@gmail.com
+Manoj Gupta,21,A-,No,No,2024-04-15,Maharashtra,Nagpur,Excellent,9193676662,manoj.gupta571@yahoo.com
+Rahul Sharma,35,O-,No,No,2022-01-06,Telangana,Nizamabad,Average,9692546176,rahul.sharma25@outlook.com
+Karthik Joshi,65,B-,No,Yes,2024-09-03,Andhra Pradesh,Visakhapatnam,Average,9672210501,karthik.joshi658@gmail.com
+Rahul Nair,76,A+,No,Yes,2022-12-05,Tamil Nadu,Madurai,Poor,9301075393,rahul.nair100@outlook.com
+Divya Gupta,70,O-,Yes,Yes,2023-10-11,Karnataka,Bengaluru,Average,9879985050,divya.gupta552@outlook.com
+Rahul Patel,34,B-,No,Yes,2023-02-04,Andhra Pradesh,Vijayawada,Excellent,9441008595,rahul.patel377@outlook.com
+Manoj Verma,22,AB-,No,Yes,2025-05-27,Maharashtra,Nagpur,Poor,9771319007,manoj.verma105@yahoo.com
+Kiran Verma,33,O+,No,No,2024-03-22,Tamil Nadu,Madurai,Poor,9897427657,kiran.verma15@outlook.com
+Rahul Gupta,65,O+,Yes,No,2024-01-31,Telangana,Nizamabad,Average,9567552480,rahul.gupta613@gmail.com
+Vikas Reddy,34,AB-,No,No,2024-08-26,Karnataka,Hubli,Average,9180254171,vikas.reddy273@gmail.com
+Vikas Sharma,33,A+,No,No,2024-07-17,Andhra Pradesh,Visakhapatnam,Average,9862706856,vikas.sharma951@yahoo.com
+Vikas Gupta,51,B-,Yes,No,2024-09-14,Tamil Nadu,Coimbatore,Excellent,9407391580,vikas.gupta460@yahoo.com
+Manoj Khan,80,A+,No,No,2025-07-13,Karnataka,Bengaluru,Poor,9218395605,manoj.khan885@outlook.com
+Divya Nair,31,A+,No,No,2022-08-10,Telangana,Hyderabad,Excellent,9132761058,divya.nair530@outlook.com
+Neha Gupta,36,A+,Yes,Yes,2025-05-08,Andhra Pradesh,Vijayawada,Poor,9336656332,neha.gupta320@gmail.com
+Neha Nair,41,AB-,Yes,No,2022-07-08,Maharashtra,Mumbai,Good,9833438733,neha.nair861@outlook.com
+Sita Singh,77,AB-,Yes,No,2025-06-25,Andhra Pradesh,Vijayawada,Average,9765137264,sita.singh740@yahoo.com
+Manoj Sharma,24,A-,No,Yes,2023-09-22,Karnataka,Bengaluru,Good,9324928953,manoj.sharma587@outlook.com
+Manoj Verma,40,AB-,No,No,2024-01-10,Maharashtra,Mumbai,Good,9611367237,manoj.verma957@yahoo.com
+Manoj Singh,66,AB-,No,Yes,2024-03-01,Telangana,Nizamabad,Good,9581029970,manoj.singh540@gmail.com
+Divya Patel,52,B+,Yes,Yes,2024-07-13,Karnataka,Mysuru,Average,9625098130,divya.patel189@outlook.com
+Kiran Gupta,67,O+,Yes,Yes,2023-07-05,Telangana,Nizamabad,Average,9141965957,kiran.gupta989@outlook.com
+Rahul Reddy,29,A-,Yes,No,2023-03-09,Tamil Nadu,Chennai,Good,9653610923,rahul.reddy376@gmail.com
+Karthik Singh,53,B-,Yes,Yes,2023-01-19,Karnataka,Mysuru,Poor,9635136653,karthik.singh288@gmail.com
+Neha Khan,23,B+,No,No,2025-06-17,Telangana,Nizamabad,Average,9227418543,neha.khan980@gmail.com
+Neha Joshi,69,O+,Yes,No,2024-10-22,Tamil Nadu,Coimbatore,Excellent,9329631126,neha.joshi880@outlook.com
+Pooja Joshi,34,A+,Yes,Yes,2023-12-12,Tamil Nadu,Chennai,Average,9316619671,pooja.joshi450@gmail.com
+Rahul Gupta,73,B-,Yes,Yes,2025-06-06,Karnataka,Bengaluru,Good,9108052063,rahul.gupta921@gmail.com
+Arjun Patel,19,A-,No,No,2023-02-27,Karnataka,Mysuru,Excellent,9025508136,arjun.patel618@yahoo.com
+Sita Patel,49,O-,No,Yes,2023-04-09,Tamil Nadu,Chennai,Poor,9585218388,sita.patel181@gmail.com
+Arjun Sharma,43,O-,No,Yes,2022-02-15,Andhra Pradesh,Visakhapatnam,Good,9948153978,arjun.sharma74@yahoo.com
+Kiran Gupta,64,AB-,No,Yes,2022-01-16,Tamil Nadu,Chennai,Poor,9211974918,kiran.gupta313@gmail.com
+Neha Patel,50,AB-,No,No,2025-11-20,Maharashtra,Mumbai,Good,9138826501,neha.patel192@gmail.com
+Kiran Singh,53,AB-,Yes,Yes,2024-07-29,Maharashtra,Nagpur,Excellent,9955611165,kiran.singh273@gmail.com
+Karthik Joshi,60,O-,Yes,Yes,2023-12-15,Maharashtra,Pune,Good,9094890167,karthik.joshi637@outlook.com
+Neha Iyer,33,AB-,Yes,Yes,2025-08-28,Maharashtra,Mumbai,Good,9558630663,neha.iyer429@yahoo.com
+Manoj Singh,20,O-,Yes,Yes,2025-05-02,Tamil Nadu,Madurai,Good,9758135483,manoj.singh402@gmail.com
+Sita Sharma,62,B+,Yes,No,2024-08-12,Karnataka,Mysuru,Average,9603100243,sita.sharma598@gmail.com
+Neha Verma,52,AB+,No,No,2023-10-03,Karnataka,Bengaluru,Good,9632020909,neha.verma265@yahoo.com
+Rahul Singh,27,AB-,No,Yes,2024-10-09,Karnataka,Hubli,Excellent,9833890404,rahul.singh267@gmail.com
+Pooja Reddy,51,A+,Yes,Yes,2024-11-07,Telangana,Nizamabad,Excellent,9798998776,pooja.reddy421@outlook.com
+Karthik Patel,60,A-,No,No,2023-09-27,Maharashtra,Pune,Excellent,9117606157,karthik.patel18@outlook.com
+Rahul Gupta,36,B+,No,No,2025-10-11,Tamil Nadu,Madurai,Good,9824999369,rahul.gupta312@outlook.com
+Sita Patel,37,AB-,Yes,Yes,2025-05-11,Andhra Pradesh,Guntur,Average,9522569882,sita.patel296@yahoo.com
+Divya Gupta,79,A-,Yes,No,2023-11-23,Tamil Nadu,Coimbatore,Poor,9803443388,divya.gupta803@yahoo.com
+Karthik Nair,49,AB+,No,Yes,2022-06-05,Tamil Nadu,Madurai,Excellent,9005610077,karthik.nair780@outlook.com
+Arjun Singh,26,O-,No,No,2022-06-02,Maharashtra,Mumbai,Average,9912977877,arjun.singh988@outlook.com
+Vikas Khan,70,O-,No,No,2023-11-14,Andhra Pradesh,Guntur,Excellent,9789578316,vikas.khan195@outlook.com
+Manoj Reddy,58,AB+,Yes,No,2022-05-20,Tamil Nadu,Chennai,Excellent,9896935715,manoj.reddy874@gmail.com
+Karthik Iyer,62,A+,No,No,2023-12-04,Tamil Nadu,Coimbatore,Good,9575678416,karthik.iyer151@outlook.com
+Sita Reddy,35,AB+,Yes,Yes,2022-06-12,Telangana,Hyderabad,Good,9702914371,sita.reddy858@outlook.com
+Arjun Gupta,22,AB-,No,Yes,2023-11-30,Andhra Pradesh,Vijayawada,Poor,9649876597,arjun.gupta188@yahoo.com
+Manoj Nair,42,A+,No,No,2022-01-07,Karnataka,Bengaluru,Excellent,9422020824,manoj.nair586@outlook.com
+Rahul Singh,52,A-,Yes,Yes,2024-01-18,Telangana,Warangal,Average,9077078261,rahul.singh478@gmail.com
+Neha Nair,45,AB+,No,Yes,2023-12-09,Telangana,Nizamabad,Excellent,9082524319,neha.nair469@yahoo.com
+Pooja Patel,78,A+,Yes,Yes,2022-03-02,Andhra Pradesh,Guntur,Excellent,9206603621,pooja.patel88@gmail.com
+Rahul Gupta,61,AB+,Yes,Yes,2022-09-05,Maharashtra,Nagpur,Good,9079658584,rahul.gupta583@gmail.com
+Divya Iyer,36,A-,Yes,Yes,2024-03-18,Maharashtra,Nagpur,Good,9037510977,divya.iyer809@outlook.com
+Pooja Singh,28,O+,No,Yes,2023-12-14,Telangana,Hyderabad,Poor,9211857162,pooja.singh762@outlook.com
+Arjun Iyer,61,A+,Yes,Yes,2022-07-07,Andhra Pradesh,Vijayawada,Poor,9450609983,arjun.iyer916@yahoo.com
+Vikas Iyer,52,AB-,No,Yes,2025-11-24,Andhra Pradesh,Guntur,Good,9639680408,vikas.iyer329@yahoo.com
+Sita Gupta,57,B+,No,No,2024-11-29,Tamil Nadu,Coimbatore,Average,9943912727,sita.gupta545@yahoo.com
+Manoj Iyer,76,AB+,No,No,2023-06-19,Tamil Nadu,Madurai,Good,9734321869,manoj.iyer629@gmail.com
+Divya Reddy,30,AB+,Yes,No,2023-08-30,Andhra Pradesh,Vijayawada,Poor,9780716415,divya.reddy89@gmail.com
+Neha Patel,41,A+,No,No,2024-04-27,Telangana,Warangal,Excellent,9021667267,neha.patel69@yahoo.com
+Manoj Gupta,60,AB-,Yes,Yes,2022-05-16,Telangana,Hyderabad,Poor,9696630046,manoj.gupta841@outlook.com
+Neha Patel,78,O+,Yes,No,2025-11-05,Maharashtra,Nagpur,Excellent,9919886640,neha.patel69@outlook.com
+Arjun Nair,24,A+,Yes,Yes,2022-05-15,Andhra Pradesh,Visakhapatnam,Excellent,9077318943,arjun.nair377@yahoo.com
+Sita Verma,40,AB-,Yes,Yes,2023-11-05,Tamil Nadu,Madurai,Average,9243778996,sita.verma479@yahoo.com
+Manoj Singh,29,O+,Yes,Yes,2025-10-14,Maharashtra,Mumbai,Poor,9558982757,manoj.singh291@yahoo.com
+Vikas Nair,31,O-,No,No,2024-10-05,Maharashtra,Mumbai,Good,9301115497,vikas.nair118@outlook.com
+Pooja Iyer,42,A+,Yes,No,2023-11-28,Andhra Pradesh,Visakhapatnam,Poor,9680696959,pooja.iyer804@gmail.com
+Neha Sharma,25,A+,Yes,Yes,2025-06-17,Karnataka,Mysuru,Excellent,9023096391,neha.sharma864@yahoo.com
+Sita Nair,46,B+,Yes,Yes,2024-12-24,Tamil Nadu,Coimbatore,Good,9382768960,sita.nair959@gmail.com
+Arjun Joshi,74,O-,No,No,2023-05-26,Andhra Pradesh,Visakhapatnam,Poor,9539960464,arjun.joshi349@yahoo.com
+Kiran Verma,38,O-,Yes,Yes,2025-04-07,Andhra Pradesh,Guntur,Excellent,9165321271,kiran.verma440@outlook.com
+Arjun Gupta,73,B-,No,Yes,2024-11-28,Maharashtra,Nagpur,Average,9480542298,arjun.gupta879@gmail.com
+Kiran Gupta,54,AB+,No,No,2022-10-29,Karnataka,Hubli,Average,9358743530,kiran.gupta625@yahoo.com
+Rahul Singh,34,A-,Yes,No,2025-05-10,Telangana,Hyderabad,Excellent,9861827339,rahul.singh712@gmail.com
+Neha Khan,58,O+,No,No,2024-03-22,Telangana,Warangal,Good,9338530038,neha.khan249@outlook.com
+Arjun Nair,39,A-,No,Yes,2025-08-10,Telangana,Hyderabad,Poor,9908264643,arjun.nair154@outlook.com
+Kiran Reddy,42,B-,No,No,2022-05-30,Andhra Pradesh,Vijayawada,Excellent,9119682819,kiran.reddy443@yahoo.com
+Karthik Patel,70,B-,Yes,No,2022-12-21,Telangana,Nizamabad,Excellent,9659021617,karthik.patel603@outlook.com
+Kiran Khan,38,AB+,No,Yes,2023-12-09,Karnataka,Bengaluru,Poor,9988302725,kiran.khan103@yahoo.com
+Kiran Sharma,19,B+,No,Yes,2022-05-25,Tamil Nadu,Madurai,Excellent,9674995430,kiran.sharma676@yahoo.com
+Divya Sharma,77,AB-,No,No,2024-03-06,Andhra Pradesh,Visakhapatnam,Average,9337940788,divya.sharma99@gmail.com
+Karthik Iyer,69,O-,Yes,No,2023-04-16,Maharashtra,Pune,Average,9320399756,karthik.iyer874@outlook.com
+Pooja Patel,73,AB-,No,No,2024-06-04,Karnataka,Mysuru,Poor,9333933651,pooja.patel219@yahoo.com
+Vikas Patel,52,O+,No,Yes,2024-12-05,Andhra Pradesh,Vijayawada,Poor,9422233967,vikas.patel715@gmail.com
+Rahul Gupta,41,AB+,No,No,2024-01-19,Karnataka,Mysuru,Average,9415822512,rahul.gupta409@yahoo.com
+Karthik Verma,28,AB+,No,No,2025-07-26,Telangana,Hyderabad,Average,9007280781,karthik.verma224@outlook.com
+Karthik Joshi,27,AB-,No,No,2024-01-19,Telangana,Nizamabad,Good,9965458374,karthik.joshi987@gmail.com
+Karthik Joshi,80,O-,Yes,Yes,2024-11-22,Karnataka,Mysuru,Excellent,9223058043,karthik.joshi29@gmail.com
+Divya Iyer,47,AB+,No,No,2023-07-06,Telangana,Nizamabad,Poor,9614711356,divya.iyer483@yahoo.com
+Neha Singh,75,AB-,Yes,No,2024-02-04,Karnataka,Mysuru,Good,9580341274,neha.singh644@gmail.com
+Karthik Nair,60,B-,No,Yes,2024-02-14,Karnataka,Bengaluru,Average,9007546182,karthik.nair815@gmail.com
+Karthik Verma,76,AB-,No,Yes,2023-02-04,Maharashtra,Mumbai,Average,9910874856,karthik.verma502@outlook.com
+Kiran Gupta,31,B+,No,Yes,2025-11-30,Karnataka,Bengaluru,Good,9250382543,kiran.gupta2@yahoo.com
+Karthik Singh,36,AB-,No,Yes,2023-09-18,Andhra Pradesh,Guntur,Average,9210570260,karthik.singh666@outlook.com
+Vikas Iyer,47,A+,Yes,No,2022-10-20,Karnataka,Mysuru,Good,9940967259,vikas.iyer845@yahoo.com
+Neha Verma,47,B-,Yes,No,2024-07-12,Andhra Pradesh,Guntur,Excellent,9124893614,neha.verma572@outlook.com
+Vikas Sharma,78,O-,No,No,2024-11-25,Andhra Pradesh,Guntur,Poor,9856955144,vikas.sharma561@gmail.com
+Pooja Reddy,49,AB+,Yes,Yes,2023-06-16,Tamil Nadu,Chennai,Average,9329520883,pooja.reddy595@gmail.com
+Kiran Joshi,18,AB+,Yes,No,2024-04-20,Maharashtra,Nagpur,Poor,9863285926,kiran.joshi559@yahoo.com
+Rahul Sharma,72,AB+,No,Yes,2023-02-24,Tamil Nadu,Madurai,Poor,9937259492,rahul.sharma365@outlook.com
+Vikas Gupta,26,O+,No,Yes,2022-10-07,Tamil Nadu,Madurai,Poor,9057048912,vikas.gupta218@yahoo.com
+Pooja Nair,35,A+,No,No,2022-03-27,Telangana,Hyderabad,Average,9781828424,pooja.nair735@outlook.com
+Neha Joshi,23,AB+,No,No,2022-10-17,Andhra Pradesh,Vijayawada,Poor,9057914358,neha.joshi862@outlook.com
+Rahul Sharma,54,A-,No,Yes,2022-08-21,Tamil Nadu,Madurai,Average,9694169611,rahul.sharma378@gmail.com
+Rahul Verma,48,AB-,Yes,Yes,2022-07-10,Telangana,Nizamabad,Excellent,9702824665,rahul.verma765@gmail.com
+Arjun Patel,64,AB-,Yes,No,2025-09-22,Andhra Pradesh,Vijayawada,Poor,9267582626,arjun.patel991@gmail.com
+Vikas Patel,37,O+,No,Yes,2023-06-30,Maharashtra,Mumbai,Average,9945274352,vikas.patel299@outlook.com
+Neha Singh,36,O+,Yes,No,2024-03-08,Maharashtra,Mumbai,Average,9484407885,neha.singh737@outlook.com
+Neha Patel,25,B+,Yes,No,2024-01-02,Tamil Nadu,Madurai,Average,9335238872,neha.patel196@gmail.com
+Divya Verma,32,A+,No,Yes,2022-07-04,Karnataka,Bengaluru,Poor,9682913945,divya.verma39@gmail.com
+Sita Singh,72,AB+,No,Yes,2023-09-03,Maharashtra,Nagpur,Poor,9214743043,sita.singh513@gmail.com
+Manoj Joshi,30,AB+,Yes,Yes,2025-05-03,Telangana,Warangal,Excellent,9903586810,manoj.joshi160@gmail.com
+Arjun Khan,62,AB+,Yes,Yes,2025-02-06,Karnataka,Bengaluru,Poor,9710781505,arjun.khan947@outlook.com
+Rahul Patel,66,B+,No,No,2023-07-17,Maharashtra,Mumbai,Average,9294180029,rahul.patel11@gmail.com
+Rahul Nair,49,O+,No,No,2022-11-25,Andhra Pradesh,Visakhapatnam,Excellent,9629699142,rahul.nair135@outlook.com
+Pooja Khan,21,A-,Yes,No,2024-06-26,Telangana,Warangal,Average,9240280607,pooja.khan391@gmail.com
+Arjun Gupta,62,A+,Yes,No,2025-04-02,Telangana,Hyderabad,Excellent,9911834247,arjun.gupta932@gmail.com
+Arjun Khan,64,B+,Yes,No,2024-04-13,Telangana,Nizamabad,Poor,9983431972,arjun.khan880@yahoo.com
+Divya Nair,65,A+,No,No,2023-02-02,Karnataka,Hubli,Poor,9893791483,divya.nair178@gmail.com
+Sita Sharma,37,AB+,Yes,Yes,2024-07-06,Karnataka,Bengaluru,Average,9641004471,sita.sharma966@gmail.com
+Manoj Singh,71,B-,Yes,Yes,2024-04-29,Karnataka,Hubli,Good,9347887699,manoj.singh3@gmail.com
+Manoj Verma,80,AB-,No,No,2022-11-10,Karnataka,Bengaluru,Good,9795030752,manoj.verma753@yahoo.com
+Neha Patel,68,AB-,No,No,2022-12-22,Andhra Pradesh,Visakhapatnam,Poor,9448320867,neha.patel106@yahoo.com
+Sita Joshi,75,AB-,Yes,Yes,2025-07-02,Tamil Nadu,Madurai,Excellent,9225706531,sita.joshi391@outlook.com
+Sita Gupta,34,AB-,Yes,No,2025-11-13,Telangana,Hyderabad,Poor,9771641817,sita.gupta280@yahoo.com
+Arjun Singh,27,B+,No,Yes,2025-04-25,Andhra Pradesh,Vijayawada,Average,9759006276,arjun.singh581@outlook.com
+Sita Verma,69,B+,No,Yes,2025-09-05,Tamil Nadu,Chennai,Excellent,9473711051,sita.verma311@gmail.com
+Manoj Joshi,52,B+,Yes,Yes,2022-02-18,Tamil Nadu,Chennai,Good,9639613228,manoj.joshi894@outlook.com
+Rahul Gupta,52,O-,No,No,2022-02-17,Telangana,Warangal,Average,9655183637,rahul.gupta449@yahoo.com
+Pooja Khan,38,A-,No,Yes,2023-05-12,Tamil Nadu,Madurai,Average,9457307253,pooja.khan130@gmail.com
+Pooja Khan,79,AB+,Yes,Yes,2022-06-26,Maharashtra,Mumbai,Good,9804633831,pooja.khan301@outlook.com
+Neha Reddy,80,B-,No,No,2024-01-08,Telangana,Hyderabad,Poor,9309461740,neha.reddy644@outlook.com

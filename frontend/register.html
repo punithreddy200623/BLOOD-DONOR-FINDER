@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register as Donor</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<h2>🩸 Donor Registration</h2>
+
+<form id="registerForm">
+
+    <input type="text" id="name" placeholder="Full Name" required><br><br>
+
+    <input type="email" id="email" placeholder="Email" required><br><br>
+
+    <input type="text" id="phone" placeholder="Phone Number" required><br><br>
+
+    <input type="text" id="blood_type" placeholder="Blood Group (e.g. O+)" required><br><br>
+
+    <input type="number" id="age" placeholder="Age" required><br><br>
+
+    <input type="text" id="state" placeholder="State" required><br><br>
+
+    <input type="text" id="district" placeholder="District" required><br><br>
+
+    <select id="health_status" required>
+        <option value="">Health Status</option>
+        <option value="Good">Good</option>
+        <option value="Average">Average</option>
+    </select><br><br>
+
+    <select id="smoker" required>
+        <option value="">Smoker?</option>
+        <option value="No">No</option>
+        <option value="Yes">Yes</option>
+    </select><br><br>
+
+    <label>Last Donation Date:</label><br>
+    <input type="date" id="last_donate_date" required><br><br>
+
+    <label>Show contact details to public?</label><br>
+    <select id="contact_visibility" required>
+        <option value="public">Yes (Public)</option>
+        <option value="private">No (Private)</option>
+    </select><br><br>
+
+    <button type="submit">Register</button>
+
+</form>
+
+<p id="registerResult"></p>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
